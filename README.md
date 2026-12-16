@@ -2,15 +2,20 @@
 
 GFMBench-API is an extensible benchmarking suite for assessing genomic foundation models (GFMs) across a diverse set of downstream tasks, including classification, variant effect prediction, and zero-shot evaluation.
 
-This repository accompanies the paper [**“GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models”**](https://doi.org/10.64898/2026.02.19.706811) (bioRxiv, 2026). If you use GFMBench-API in your research, please cite the paper:
+This repository accompanies the paper [**“GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models”**](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btag919/9201377) (Bioinformatics, 2026). If you use GFMBench-API in your research, please cite the paper:
 
 ```bibtex
-@article{larey2026gfmbench,
-  title   = {GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models},
-  author  = {Larey, Ariel and Dahan, Elay and Bleiweiss, Amit and Kellerman, Raizy and Leib, Guy and Nayshool, Omri and Ofer, Dan and Zinger, Tal and Dominissini, Dan and Rechavi, Gideon and Bussola, Nicole and Lee, Simon and O'Connell, Shane and Hoang, Dung and Wirth, Marissa and Charney, Alexander W. and Shavit, Yoli and Daniel, Nati},
-  journal = {bioRxiv},
-  year    = {2026},
-  doi     = {10.64898/2026.02.19.706811}
+@article{10.1093/bioinformatics/btag919,
+    author = {Larey, Ariel and Dahan, Elay and Bleiweiss, Amit and Kellerman, Raizy and Leib, Guy and Nayshool, Omri and Ofer, Dan and Zinger, Tal and Dominissini, Dan and Rechavi, Gideon and Bussola, Nicole and Lee, Simon and O’Connell, Shane and Hoang, Dung and Wirth, Marissa and Charney, Alexander W and Shavit, Yoli and Daniel, Nati},
+    title = {GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models},
+    journal = {Bioinformatics},
+    pages = {btag919},
+    year = {2026},
+    month = {12},
+    issn = {1367-4811},
+    doi = {10.1093/bioinformatics/btag919},
+    url = {https://doi.org/10.1093/bioinformatics/btag919},
+    eprint = {https://academic.oup.com/bioinformatics/advance-article-pdf/doi/10.1093/bioinformatics/btag919/74596740/btag919.pdf},
 }
 ```
 
@@ -546,11 +551,17 @@ NVIDIA-authored code in this repository is licensed under the **Apache License, 
 Each contributed `.py` file includes NVIDIA `SPDX-FileCopyrightText`, `SPDX-License-Identifier: Apache-2.0`, and the **short Apache-2.0 notice** (through “limitations under the License”), then **third-party URL** notices scoped to that file (or the line stating that the module does not embed third-party data download URLs). Python package attributions remain in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). The full Apache-2.0 text is in [LICENSE](LICENSE).
 
 ## Citation
-@article{larey2026gfmbench,
-  title={GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models},
-  author={Ariel Larey, Elay Dahan, Amit Bleiweiss, Raizy Kellerman, Guy Leib, Omri Nayshool, Dan Ofer, Tal Zinger, Dan Dominissini,  Gideon Rechavi,  Nicole Bussola,  Simon Lee,  Shane O’Connell,  Dung Hoang,  Marissa Wirth,  Alexander W. Charney,  Yoli Shavit,  Nati Daniel},
-  journal={bioRxiv},
-  pages={2026--02},
-  year={2026},
-  publisher={Cold Spring Harbor Laboratory}
+```bibtex
+@article{10.1093/bioinformatics/btag919,
+    author = {Larey, Ariel and Dahan, Elay and Bleiweiss, Amit and Kellerman, Raizy and Leib, Guy and Nayshool, Omri and Ofer, Dan and Zinger, Tal and Dominissini, Dan and Rechavi, Gideon and Bussola, Nicole and Lee, Simon and O’Connell, Shane and Hoang, Dung and Wirth, Marissa and Charney, Alexander W and Shavit, Yoli and Daniel, Nati},
+    title = {GFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models},
+    journal = {Bioinformatics},
+    pages = {btag919},
+    year = {2026},
+    month = {12},
+    issn = {1367-4811},
+    doi = {10.1093/bioinformatics/btag919},
+    url = {https://doi.org/10.1093/bioinformatics/btag919},
+    eprint = {https://academic.oup.com/bioinformatics/advance-article-pdf/doi/10.1093/bioinformatics/btag919/74596740/btag919.pdf},
 }
+```
